@@ -11,7 +11,10 @@
      "ai": ["Claude Code", "Gemini"], "url": "https://my-classifier-one.vercel.app/", "img": ""},
     {"week": 3, "title": "출장비 정산 정리기 — 빈 폴더에서", "line": "출장비 엑셀을 끌어다 놓으면 내 처방대로 정리본과 바꾼 기록이 나옵니다. 파일은 브라우저를 떠나지 않습니다",
      "judgment": "금액과 박수가 의심스러운 줄은 고치지 않고 표시했다. 표시하지 않은 줄 가운데 정답에 있는 합계는 정답과 0원 차이였다",
-     "ai": ["Claude Code"], "url": "https://my-cleaner-swart.vercel.app/", "img": ""}
+     "ai": ["Claude Code"], "url": "https://my-cleaner-swart.vercel.app/", "img": ""},
+    {"week": 4, "title": "출장비 월간 보고 SQL 앱 — 내 주제로", "line": "추출한 엑셀 세 개(직원 · 출장 · 정산)를 넣으면 부서별 한 명당 출장비가 SQL과 함께 나옵니다",
+     "judgment": "테이블 세 개를 정산 → 출장 → 직원 순으로 먼저 집계하고, 직원 테이블 기준으로 LEFT JOIN했다. 바로 조인하면 한 명당 금액이 20분의 1이 되고 1위가 바뀌었다. 숨겨 둔 정답과 여덟 부서 모두 같았다",
+     "ai": ["Claude Code (MCP · 서브에이전트)", "BigQuery", "Gemini"], "url": "https://my-window-rho.vercel.app/", "img": ""}
   ],
   "proposal": null
 }
