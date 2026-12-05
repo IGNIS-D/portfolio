@@ -17,7 +17,10 @@
      "ai": ["Claude Code (MCP · 서브에이전트)", "BigQuery", "Gemini"], "url": "https://my-window-rho.vercel.app/", "img": ""},
     {"week": 5, "title": "지표 사전", "line": "",
      "judgment": "",
-     "ai": [], "url": "https://metric-dictionary-seven.vercel.app/", "img": ""}
+     "ai": [], "url": "https://metric-dictionary-seven.vercel.app/", "img": ""},
+    {"week": 6, "title": "생산 설비관리 주간 보고 대시보드 — 내 업무로", "line": "횡전개 진행율 · 라인/공정별 현장 점검 횟수 · 문서(버전관리 · SOP제작) 처리를 매주 스냅샷 한 장으로 판정해 보여 줍니다. 데이터는 직접 설계한 1년치 합성 데이터입니다",
+     "judgment": "최근 주의 변화와 실험 다섯 건의 문제는 생성기가 난수로 심게 하고, 정답 파일을 열지 않은 채 판정 기준을 세웠다. 라인별 주간 값은 분모가 40건 안팎이라 «표본 부족»으로 숨기고, 라인별로는 월간으로 본다",
+     "ai": ["Claude Code (스킬 · 서브에이전트)"], "url": "https://my-analytics-quality-site.vercel.app/", "img": "img/w6.png"}
   ],
   "proposal": null
 }
